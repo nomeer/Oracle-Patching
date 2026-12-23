@@ -1,0 +1,29 @@
+# Backups, database files, and Oracle home copies
+*.bkp
+*.dbf
+*.ctl
+*.redo
+*.arc
+*backup*
+19c_home_unpatched/
+OPatch_old/
+
+# Patch archives and extracted installers
+*.zip
+39898799/
+40375216/
+p6880880_*.zip
+
+# Logs and temporary outputs
+*.log
+*.trc
+*.trm
+*.out
+*.tmp
+logs/
+
+# Credentials and local environment overrides
+*.env
+local.bat
+*.ora
+wallet/
