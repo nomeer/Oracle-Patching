@@ -4,7 +4,7 @@
 *.ctl
 *.redo
 *.arc
-*backup*
+backup*
 19c_home_unpatched/
 OPatch_old/
 
